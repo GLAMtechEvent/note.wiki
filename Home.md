@@ -6,7 +6,7 @@
 
 
 ### Season0２
-[GLAMtech vol.07](http://glamtech007.peatix.com) 「IIIF Manifestを書く」
+[GLAMtech vol.07]() 「IIIF Manifestを書く」[Peatix告知ページ](http://glamtech007.peatix.com)
 
 [GLAMtech vol.06](http://glamtech006.peatix.com) 「GitHubとFlickrでつくる収蔵資料ページ」
 
