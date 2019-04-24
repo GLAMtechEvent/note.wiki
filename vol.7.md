@@ -36,6 +36,10 @@ _＊何らかの操作ミスで、スライドや作業ドキュメントが壊�
 
 　IIIFは相互運用性が高く、機能性の高いViewerが複数あるおかげで画像の閲覧環境を飛躍的に向上させています。IIIFに則って画像提供するのはハードルがまだまだ高いと思いますが、Image serverを立ち上げなくてもManifest fileを工夫すれば、様々なコレクションを作成できます。まずはIIIF Viewerで画像閲覧をして、その後Manifest fileを編集する、学びの流れはお勧めです。今回も半日で大いに成長できたように感じます。
 
+## 追記
+ 参加された江草さんが復習を兼ねてまとめてくださった文書です。
+「IIIF Manifestを書く: 「あいご十二段」を題材に」 https://docs.google.com/document/d/1H68tMEil73sKoh75pqAoMz-LG6SlGFFyAzecHr2qLZk/edit?fbclid=IwAR1tXlHXyagWMqYH0xDI0EqZ7BTu7KdegTQdXBmMmpKGEsemDSuvJ5i5XaM
+
 ## 次回以降のテーマ検討
 
 ```
