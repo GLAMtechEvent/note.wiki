@@ -38,7 +38,9 @@ _＊何らかの操作ミスで、スライドや作業ドキュメントが壊�
 
 ## 追記
  参加された江草さんが復習を兼ねてまとめてくださった文書です。
-「IIIF Manifestを書く: 「あいご十二段」を題材に」 https://docs.google.com/document/d/1H68tMEil73sKoh75pqAoMz-LG6SlGFFyAzecHr2qLZk/edit?fbclid=IwAR1tXlHXyagWMqYH0xDI0EqZ7BTu7KdegTQdXBmMmpKGEsemDSuvJ5i5XaM
+
+- 「IIIF Manifestを書く: 「あいご十二段」を題材に」 https://docs.google.com/document/d/1H68tMEil73sKoh75pqAoMz-LG6SlGFFyAzecHr2qLZk/edit?fbclid=IwAR1tXlHXyagWMqYH0xDI0EqZ7BTu7KdegTQdXBmMmpKGEsemDSuvJ5i5XaM
+  - 改訂版：「IIIF Manifestを書く:会津日新館細江図を題材に」 https://qiita.com/yegusa/items/9ffbe130a475f1d1aec1
 
 ## 次回以降のテーマ検討
 
